@@ -1,6 +1,6 @@
 # Efficient Single-Round Obfuscation of Search and Result Patterns in Searchable Encryption
 
-This is the full implementation for our FROST.
+This is the full implementation for our [FROST](https://eprint.iacr.org/2026/1471.pdf).
 
 **WARNING**: This is an academic proof-of-concept prototype and has not received careful code review. This implementation is NOT ready for production use.
 
