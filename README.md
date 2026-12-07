@@ -57,7 +57,7 @@ By default, it starts the process with default parameters Bloom_filter_size = 29
 If the code is found useful, we would be appreciated if our paper can be cited with the following bibtex format: 
 
 ```bibtex
-@inproceedings{le2026,
+@inproceedings{frost2026,
     author = {Le, Tung and Hoang, Thang},
     title = {Efficient Single-Round Obfuscation of Search and Result Patterns in Searchable Encryption},
     year = {2026},
