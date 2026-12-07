@@ -58,13 +58,13 @@ If the code is found useful, we would be appreciated if our paper can be cited w
 
 ```bibtex
 @inproceedings{le2026,
- author = {Le, Tung and Hoang, Thang},
- title = {Efficient Single-Round Obfuscation of Search and Result Patterns in Searchable Encryption},
- year = {2026},
- doi = {10.1145/3830454.3832727},
- booktitle = {Proceedings of the 2026 ACM SIGSAC Conference on Computer and Communications Security},
- pages = {1910–1924},
- location = {The Hague, Netherlands}
+    author = {Le, Tung and Hoang, Thang},
+    title = {Efficient Single-Round Obfuscation of Search and Result Patterns in Searchable Encryption},
+    year = {2026},
+    doi = {10.1145/3830454.3832727},
+    booktitle = {Proceedings of the 2026 ACM SIGSAC Conference on Computer and Communications Security},
+    pages = {1910–1924},
+    location = {The Hague, Netherlands}
 }
 ```
 
